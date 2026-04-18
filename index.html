@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Help Desk</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- EmailJS -->
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+  <script>
+    (function(){
+      emailjs.init("RxoMrPZfZ6Sw90YRe");
+    })();
+  </script>
+</head>
+
+<body>
+
+<h2>IT Help Desk</h2>
+
+<input type="text" id="nameInput" placeholder="Your Name">
+<input type="email" id="emailInput" placeholder="Your Email">
+<input type="text" id="issueInput" placeholder="Enter issue">
+
+<button onclick="addTicket()">Submit</button>
+
+<ul id="ticketList"></ul>
+
+<script src="script.js"></script>
+
+</body>
+</html>
